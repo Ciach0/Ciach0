@@ -27,6 +27,3 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=Ciach0&show_icons=true&locale=en&layout=compact" alt="Ciach0" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=Ciach0&show_icons=true&locale=en" alt="Ciach0" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=Ciach0&" alt="Ciach0" /></p>
-
