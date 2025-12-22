@@ -2,7 +2,7 @@
 
 ### I'm a young programmer and a programming languages enthusiast.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Ciach0&label=Profile views&color=0e75b6&style=flat" alt="Ciach0" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=Ciach0&label=Profile%20views&color=0e75b6&style=flat" alt="Ciach0" /> </p>
 
 <p align="left"> <a href="https://twitter.com/__Ciach0" target="blank"><img src="https://img.shields.io/twitter/follow/__Ciach0?logo=twitter&style=for-the-badge" alt="__Ciach0" /></a> </p>
 
