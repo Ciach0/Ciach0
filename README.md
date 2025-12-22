@@ -9,17 +9,17 @@
 
 - 🔭 Currently working on [AmpersandBot](https://ampersandbot.xyz)
 
-- 🌱 Currently learning **[Next.js](https://nextjs.org)**
+- 🌱 Currently learning **[Next.js](https://nextjs.org)** and **[.NET](https://dotnet.microsoft.com)**
 
-- 📫 Contact: **Email: ciach795@gmail.com | Discord: ciach0_#3536, [Server](https://discord.gg/ggvm5GKbev) | Telegram: [Link](https://t.me/@ciach795)**
+- 📫 Contact: **Email: ciach795@gmail.com or kontakt@ciach795.com | Discord: ciach0_ [Server](https://discord.gg/mrZHxfhA43) | Telegram: [Link](https://t.me/@ciach795)**
 
 - 🔥 Fun fact: **I started programming back in 2016.**
 
 <h3 align="left">Contact:</h3>
 <p align="left">
 <a href="https://twitter.com/ciach0_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="ciach0_" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/ucanx6gqozwhpynxh4v4zoqw" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ucanx6gqozwhpynxh4v4zoqw" height="30" width="40" /></a>
-<a href="https://discord.gg/ggvm5GKbev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ggvm5GKbev" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@ciach0_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ucanx6gqozwhpynxh4v4zoqw" height="30" width="40" /></a>
+<a href="https://discord.gg/mrZHxfhA43" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ggvm5GKbev" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">I use and respect:</h3>
