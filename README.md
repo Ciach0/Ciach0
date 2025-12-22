@@ -18,7 +18,7 @@
 <p align="left">
 <a href="https://github.com/Ciach0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Ciach0" height="30" width="40" /></a>
 <a href="https://twitter.com/__Ciach0" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="__Ciach0" height="30" width="40" /></a>
-<a href="https://discord.gg/ciach0_ ([Server](https://discord.gg/mrZHxfhA43))" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ciach0_ ([Server](https://discord.gg/mrZHxfhA43))" height="30" width="40" /></a>
+<a href="https://discord.gg/mrZHxfhA43" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="ciach0_ ([Server](https://discord.gg/mrZHxfhA43))" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
