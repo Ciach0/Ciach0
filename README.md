@@ -8,7 +8,7 @@
 
 - 🔭 I'm currently working on **[AmpersandBot](https://ampersandbot.xyz)**
 
-- 🌱 I'm currently learning **[Next.js](https://nextjs.org) and [.NET](https://dotnet.microsoft.com)**
+- 🌱 I'm currently learning **[Rust](https://rust-lang.org) and [.NET](https://dotnet.microsoft.com)**
 
 - 📫 How to reach me **ciach795@gmail.com OR kontakt@ciach795.com**
 
